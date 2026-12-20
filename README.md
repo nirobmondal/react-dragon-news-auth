@@ -1,8 +1,27 @@
-# React + Vite
+# Dragon News
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A news portal built with React. Browse news by category and see the latest headlines in a scrolling marquee.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Category-based news feed loaded with React Router loaders
+- Breaking-news marquee
+- Header with today's date (Moment.js)
+- News cards with author, rating, and views
+- Social login buttons and "Find us on" sidebar (authentication not wired up yet)
+
+## Tech stack
+
+React · Vite · React Router · Tailwind CSS · Moment.js · react-fast-marquee · react-icons
+
+## API
+
+`https://openapi.programming-hero.com/api/news/categories`
+`https://openapi.programming-hero.com/api/news/category/{id}`
+
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
