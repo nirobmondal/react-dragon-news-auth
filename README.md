@@ -12,7 +12,7 @@ A news portal built with React. Browse news by category and see the latest headl
 
 ## Tech stack
 
-React · Vite · React Router · Tailwind CSS · Moment.js · react-fast-marquee · react-icons
+React · Vite · React Router · Tailwind CSS · daisyUI · Moment.js · react-fast-marquee · react-icons
 
 ## API
 
@@ -22,6 +22,8 @@ React · Vite · React Router · Tailwind CSS · Moment.js · react-fast-marquee
 ## Getting started
 
 ```bash
+git clone https://github.com/nirob357/dragon-news-react.git
+cd dragon-news-react
 npm install
 npm run dev
 ```
